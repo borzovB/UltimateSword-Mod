@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "nameproject:block/block_two"
+    }
+  }
+}

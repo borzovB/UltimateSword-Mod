@@ -26,6 +26,7 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import org.slf4j.Logger;
+import com.example.nameproject.artillery.ArtilleryItem;
 
 // Главный класс
 @Mod("nameproject")
@@ -66,6 +67,13 @@ public class NewClassMajor
     public static final RegistryObject<Item> ITEM_TWO = ITEMS.register("block_two",
             () -> new BlockItem(BLOCK_TWO.get(),
                     new Item.Properties().tab(ExampleTab.EXAMPLE_TAB)));
+
+    public static final RegistryObject<Item> ARTILLERY_TABLET =
+            ITEMS.register("artillery_tablet",
+                    () -> new ArtilleryItem(new Item.Properties()
+                            .tab(ExampleTab.EXAMPLE_TAB)
+                            .stacksTo(1)
+                            .rarity(Rarity.EPIC)));
 
     // Метод предоставляет интерфейс для взаимодействия с игрой
     public NewClassMajor()

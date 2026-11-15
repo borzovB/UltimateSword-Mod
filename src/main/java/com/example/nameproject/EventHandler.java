@@ -1,4 +1,5 @@
 package com.example.nameproject;
+//.\gradlew.bat runClient
 // Класс отвечает за мониторинг дропа для меча
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
